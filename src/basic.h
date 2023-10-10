@@ -187,16 +187,16 @@ string(const char* val, size_t len) {
 }
 
 static inline const char* __attribute__((const, unused, warn_unused_result))
-string_raw(string_t s1) {
-  return s1.val;
+string_raw(string_t str) {
+  return str.val;
 }
 
 static inline size_t __attribute__((const, unused, warn_unused_result))
-string_len(string_t s1) {
-  return s1.len;
+string_len(string_t str) {
+  return str.len;
 }
 
 static inline bool __attribute__((const, unused, warn_unused_result))
-string_eq(string_t s1, string_t s2) {
-  return s1.len == s2.len && !memcmp(s1.val, s2.val, s1.len);
+string_eq(string_t str1, string_t str2) {
+  return str1.len == str2.len && !memcmp(str1.val, str2.val, str1.len);
 }

@@ -24,11 +24,11 @@ typedef struct region* region_t;
 static inline region_t r_create();
 
 // Create a region, allocate a container, and place the region inside.
-#define r_create_w_container(CONTAINER, FIELD)                                 \
+#define r_create_w_container(CONTAINER, FIELD, ...)                            \
   do {                                                                         \
     region_t __r_new_reg = r_create();                                         \
     (CONTAINER)          = r_malloc(__r_new_reg, typeof(*(CONTAINER)));        \
-    (CONTAINER)->FIELD   = __r_new_reg;                                        \
+    *(CONTAINER) = new(typeof(*(CONTAINER)), .FIELD = __r_new_reg, __VA_ARGS__); \
   } while(0)
 
 // Allocate memory of type TYPE within the region REG.

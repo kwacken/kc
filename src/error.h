@@ -22,6 +22,7 @@
 //  - Add setjmp capabilities.
 
 #include <setjmp.h>
+#include <errno.h>
 
 #include "basic.h"
 

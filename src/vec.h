@@ -160,7 +160,7 @@
 // Private
 
 static inline void
-__vec_generic_destructor(void* vec);
+vec_generic_destructor(void* vec);
 
 ////////////////////////////////////////////////////////////////////////////////
 
@@ -176,7 +176,7 @@ __vec_generic_destructor(void* vec);
   } while (0)
 
 static inline void
-__vec_generic_destructor(void* vec_) {
+vec_generic_destructor(void* vec_) {
   vec_t(char)* vec = cast(typeof(vec), vec_);
   vec_destroy(vec);
 }
