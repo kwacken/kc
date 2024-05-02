@@ -2,7 +2,7 @@
 //
 // hmap.h - A generic hashmap structure, using a robinhood algorithm.
 //
-// All functions on the hashmap have the name form HMAP_NAME ## _<name>.
+// All functions on the hashmap have the name form HMAP_NAME ## _"function".
 //
 // Parameters:
 //   - HMAP_NAME        :: Name of hashmap type

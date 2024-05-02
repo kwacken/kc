@@ -93,7 +93,8 @@ static inline void r_destroy(region_t);
 // Subregions
 //
 // Subregions are regions which are contained with another region. They are
-// destroyed when the parent region is destroyed, unless the are extracted first.
+// destroyed when the parent region is destroyed, unless they are extracted
+// first.
 
 // Create a subregion with tag TAG (int) in region REG.
 /////
