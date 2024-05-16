@@ -79,7 +79,7 @@ struct POOL(free_elem) {
   SLIST_ENTRY(struct POOL(free_elem)) slist;
 };
 
-static const POOL(REAL_POOL_SIZE) = POOL_BLOCK_SIZE * POOL_SIZE;
+static const size_t POOL(REAL_POOL_SIZE) = POOL_BLOCK_SIZE * POOL_SIZE;
 
 SLIST_DECL(POOL(block_slist), struct POOL(block));
 struct POOL(block) {
