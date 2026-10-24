@@ -1,0 +1,6 @@
+# Mechanical reformats, for git blame --ignore-revs-file (or
+# git config blame.ignoreRevsFile .git-blame-ignore-revs).
+f8f2e2d9a33415b2e3197553b8be43dd43758770 # Reformat with make format
+# Braces on every block, blank lines around contracts and blocks.
+bb4f3b27b04a441986388885559013add23d7f89
+d73261f979e9bbeb7640dcd046072e78c3c8d862
