@@ -1,0 +1,90 @@
+# kc style: clang-format 21 or later. Run with make format, which also aligns
+# macro backslashes (tools/backslash.awk).
+BasedOnStyle: LLVM
+ColumnLimit: 80
+IndentWidth: 2
+ContinuationIndentWidth: 2
+UseTab: Never
+WhitespaceSensitiveMacros: [__VA_OPT__]
+
+PointerAlignment: Left
+SpaceAfterCStyleCast: true
+Cpp11BracedListStyle: false
+BreakAfterReturnType: All
+BreakBeforeBinaryOperators: All
+AllowShortFunctionsOnASingleLine: None
+AllowShortIfStatementsOnASingleLine: Never
+# Every if, for, while and foreach body is braced.
+InsertBraces: true
+AllowShortLoopsOnASingleLine: false
+AllowShortCaseLabelsOnASingleLine: true
+SpaceBeforeParensOptions:
+  AfterControlStatements: true
+  AfterForeachMacros: false
+SpaceBeforeParens: Custom
+
+# Macro bodies are left as written; tools/backslash.awk aligns their
+# backslashes.
+SkipMacroDefinitionBody: true
+AlignEscapedNewlines: Right
+AlignConsecutiveMacros: Consecutive
+IndentPPDirectives: Leave
+SortIncludes: Never
+
+AttributeMacros: [KC_COUNTED_BY, KC_DEALLOC, KC_ACCESS]
+TypenameMacros:
+  [kc_as_string_t, kc_catch_t, kc_parray_t, kc_ptr_iter_t, kc_slist_field_t,
+   kc_slist_t, kc_vec_t, kc_pointer, kc_derefed, kc_member_typeof,
+   kc_array_elem_typeof, kc_parray_elem_typeof, kc_vec_elem_typeof,
+   as_string_t, catch_t, parray_t, ptr_iter_t, slist_field_t, slist_t, vec_t,
+   pointer, derefed, member_typeof, array_elem_typeof, parray_elem_typeof,
+   vec_elem_typeof]
+ForEachMacros:
+  - kc_range_foreach
+  - kc_range_foreach_rev
+  - kc_array_foreach
+  - kc_array_foreach_rev
+  - kc_array_idx_foreach
+  - kc_array_idx_foreach_rev
+  - kc_parray_foreach
+  - kc_parray_foreach_rev
+  - kc_parray_idx_foreach
+  - kc_ptr_iter_foreach
+  - kc_ptr_iter_foreach_rev
+  - kc_slist_foreach
+  - kc_slist_foreach_entry
+  - kc_slist_mut_foreach
+  - kc_dlist_foreach
+  - kc_pool_foreach
+  - kc_string_foreach
+  - kc_vec_foreach
+  - kc_vec_foreach_rev
+  - kc_vec_idx_foreach
+  - kc_vec_idx_foreach_rev
+  - kc_hmap_foreach
+  - kc_bitvec_foreach
+  - kc_bench_time
+  - range_foreach
+  - range_foreach_rev
+  - array_foreach
+  - array_foreach_rev
+  - array_idx_foreach
+  - array_idx_foreach_rev
+  - parray_foreach
+  - parray_foreach_rev
+  - parray_idx_foreach
+  - ptr_iter_foreach
+  - ptr_iter_foreach_rev
+  - slist_foreach
+  - slist_foreach_entry
+  - slist_mut_foreach
+  - dlist_foreach
+  - pool_foreach
+  - string_foreach
+  - vec_foreach
+  - vec_foreach_rev
+  - vec_idx_foreach
+  - vec_idx_foreach_rev
+  - hmap_foreach
+  - bitvec_foreach
+  - bench_time
